@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**viktoriiakychan/viktoriiakychan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><img src="assets/header.svg" width="100%" alt="Viktoriia Kychan, from idea to live product. Computer Science at UCD, open to summer 2027 internships"></p>
+<p align="center">I'm a second-year Computer Science student at UCD who loves building products, from the first idea to something people can actually use. I work full-stack, with an eye for design. I'm looking for a software engineering internship for summer 2027.</p>
+<p align="center"><a href="https://www.linkedin.com/in/viktoriia-kychan/"><img src="assets/linkedin.svg" width="220" alt="LinkedIn: Viktoriia Kychan"></a> &nbsp; <a href="mailto:viktoriia.kychan@gmail.com"><img src="assets/email.svg" width="322" alt="Email viktoriia.kychan@gmail.com"></a></p>
+<p><img src="assets/stack.svg" width="100%" alt="Languages: Python, JavaScript, TypeScript, Java, C, C++, HTML, CSS; Front end: React, React Native, Expo, Tailwind, three.js; Back end and data: Flask, SQLite, Firebase, Gmail API, OAuth2; Design and tools: Figma, Git, GitHub, Sitejet"></p>
+<p><img src="assets/slan.svg" width="100%" alt="Slán Abhaile, 1st place, HackUCD × Stripe 2026. Safest-route-home app for women and gender minorities, with an AI "call a friend". Built in a team of four. OpenStreetMap · Smart Dublin · NTA data"></p>
+<p><a href="https://pickle-movies.web.app"><img src="assets/pickle.svg" width="100%" alt="Pickle, Live on the web. No more endless scrolling on movie night. Join a room with friends and swipe until you all agree on a film. React Native · TypeScript · Firebase"></a></p>
+<p><a href="https://github.com/viktoriiakychan/unclutter"><img src="assets/unclutter.svg" width="100%" alt="Unclutter, In progress. Gmail cleanup with inbox analytics and a health score, inspired by my mum's 15,000 unread emails. React · Tailwind · Flask · SQLite"></a></p>
+<p><img src="assets/nest.svg" width="100%" alt="Nest Studio, Contributor. Redesign a home in plan, 3D and walk-through views. I build features across the fit engine and 3D scene. JavaScript · three.js"></p>
+<p><a href="https://womenplus-cs.ucd.ie/"><img src="assets/wcs.svg" width="100%" alt="Women+@CompSci, Designer and web lead. A new brand identity for the UCD society, with a fresh logo, colours, fonts and website.  Figma · Sitejet · CSS"></a></p>
+<p><img src="assets/contrib.svg" width="100%" alt="My contributions, one for each day I coded"></p>
+<p align="center"><a href="https://www.linkedin.com/in/viktoriia-kychan/">LinkedIn</a> · <a href="mailto:viktoriia.kychan@gmail.com">Email</a></p>
